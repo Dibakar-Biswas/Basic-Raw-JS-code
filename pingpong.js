@@ -11,5 +11,3 @@ function pingPong() {
     }
   }
 }
-
-console.log(pingPong([5]));
